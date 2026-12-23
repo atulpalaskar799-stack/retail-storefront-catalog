@@ -1,5 +1,9 @@
 
 test_id,test_case,expected,observed,pass_fail,evidence
 T01,Normal input,"All valid products should display with correct name category price and stock","Product cards displayed with product details and category-based images",PASS,"screenshots/validation/desktop-view.png"
-T02,Missing or empty input,"Website should display a friendly message when no product records are available","No product records found. message displayed correctly",PASS,"screenshots/validation/empty-input.png"
-T03,Constraint violation,"Invalid price or negative stock records should not be displayed","Invalid Test Product was excluded because price and stock were negative",PASS,"screenshots/validation/constraint-violation.png"
+T02,Empty input,"Website should display a friendly message when no product records are available","No product records found message displayed correctly",PASS,"screenshots/validation/empty-input.png"
+T03,Constraint violation,"Invalid price or negative stock records should not be displayed","Invalid product records were excluded during validation",PASS,"screenshots/validation/constraint-violation.png"
+T04,Add multiple products,"Selected products should appear in cart and subtotal should equal combined item totals","Multiple products were added successfully and subtotal was calculated correctly",PASS,"screenshots/validation/cart-add.png"
+T05,Quantity stock limit,"Quantity must not exceed available stock","Quantity increase was restricted at the available stock limit",PASS,"screenshots/validation/cart-quantity-limit.png"
+T06,Remove product,"Removed product should disappear and subtotal should recalculate","Product was removed successfully and subtotal was recalculated",PASS,"screenshots/validation/cart-remove.png"
+T07,Empty cart,"Empty cart message should appear and subtotal should be zero","Empty cart message displayed and subtotal returned to 0.00",PASS,"screenshots/validation/cart-empty.png"
