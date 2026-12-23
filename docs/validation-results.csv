@@ -1,0 +1,5 @@
+
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,"All valid products should display with correct name category price and stock","Product cards displayed with product details and category-based images",PASS,"screenshots/validation/desktop-view.png"
+T02,Missing or empty input,"Website should display a friendly message when no product records are available","No product records found. message displayed correctly",PASS,"screenshots/validation/empty-input.png"
+T03,Constraint violation,"Invalid price or negative stock records should not be displayed","Invalid Test Product was excluded because price and stock were negative",PASS,"screenshots/validation/constraint-violation.png"
